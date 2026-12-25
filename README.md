@@ -1,16 +1,28 @@
-# React + Vite
+# Travel Country Guide
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React and Vite project for exploring country data. It separates the work of fetching country information, filtering results and saving personal lists in the browser.
 
-Currently, two official plugins are available:
+## Where to find each feature
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The project is in development. The default branch shows the landing page and navigation. The features below are on separate branches and are not yet integrated into a single app.
 
-## React Compiler
+| Branch | What to explore |
+| --- | --- |
+| [main](https://github.com/Iammar2005/TravelCountryGuide/tree/main) | Page structure and navigation layout |
+| [feature/core-app](https://github.com/Iammar2005/TravelCountryGuide/tree/feature/core-app) | REST Countries API requests, country cards, search and loading states |
+| [feature/favorites-wishlist](https://github.com/Iammar2005/TravelCountryGuide/tree/feature/favorites-wishlist) | Components and localStorage helpers for favourites and wishlists |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Run the search version locally
 
-## Expanding the ESLint configuration
+Install Git, Node.js and npm, then run the following commands.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```sh
+git clone --branch feature/core-app https://github.com/Iammar2005/TravelCountryGuide.git
+cd TravelCountryGuide
+npm install
+npm run dev
+```
+
+Open the local URL printed by Vite. Country data requires an internet connection. The app requests a limited set of fields including name, capital, region, population and flag.
+
+Run `npm run lint` to check the code or `npm run build` to create a production build.
